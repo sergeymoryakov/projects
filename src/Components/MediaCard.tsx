@@ -72,15 +72,25 @@ export default function MediaCard({
                         ))}
                 </Stack>
             </CardContent>
-            <CardActions>
+            <CardActions sx={{ px: 2, pb: 2 }}>
                 <Button
                     size="small"
-                    LinkComponent="a"
+                    variant="contained"
                     href={project.view}
                     target="_blank"
                     aria-label={`View ${project.title} (opens in a new tab)`}
                 >
                     View
+                </Button>
+                <Button
+                    size="small"
+                    variant="outlined"
+                    color="inherit"
+                    href={project.code}
+                    target="_blank"
+                    aria-label={`Code of ${project.title} on GitHub (opens in a new tab)`}
+                >
+                    Code
                 </Button>
             </CardActions>
         </Card>

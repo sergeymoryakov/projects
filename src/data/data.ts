@@ -6,6 +6,7 @@ export interface Project {
     view: string;
     code: string;
     display: boolean;
+    featured?: boolean; // featured projects come first, in the order of this list
     id: number;
 }
 
@@ -18,6 +19,7 @@ const projects: Project[] = [
         view: "https://sergeymoryakov.github.io/kza-website/",
         code: "https://github.com/sergeymoryakov/kza-website/",
         display: true,
+        featured: true,
         id: 1,
     },
     {
@@ -38,6 +40,7 @@ const projects: Project[] = [
         view: "https://sergeymoryakov.github.io/ecommerce-avia/",
         code: "https://github.com/sergeymoryakov/ecommerce-avia",
         display: true,
+        featured: true,
         id: 3,
     },
     {
@@ -48,6 +51,7 @@ const projects: Project[] = [
         view: "https://sergeymoryakov.github.io/seppo-digital/",
         code: "https://github.com/sergeymoryakov/seppo-digital/",
         display: true,
+        featured: true,
         id: 4,
     },
     {
@@ -158,6 +162,7 @@ const projects: Project[] = [
         view: "https://sergeymoryakov.github.io/under-construction/",
         code: "https://github.com/sergeymoryakov/under-construction/",
         display: true,
+        featured: true,
         id: 15,
     },
     {

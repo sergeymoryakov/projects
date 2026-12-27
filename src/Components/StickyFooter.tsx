@@ -15,7 +15,7 @@ export default function StickyFooter(): ReactElement {
                 color: COLORS.cloud,
             }}
         >
-            <Container maxWidth={false}>
+            <Container maxWidth="xl">
                 <Typography variant="body1">SEPPO.digital</Typography>
                 <Typography variant="body2" sx={{ color: COLORS.softGray }}>
                     © {new Date().getFullYear()} Helsinki, Finland
