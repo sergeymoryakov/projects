@@ -18,7 +18,7 @@ export default function StickyFooter(): ReactElement {
             <Container maxWidth="sm">
                 <Typography variant="body1">SEPPO.digital</Typography>
                 <Typography variant="body2">
-                    © 2024 Helsinki, Finland
+                    © {new Date().getFullYear()} Helsinki, Finland
                 </Typography>
             </Container>
         </Box>
