@@ -50,7 +50,7 @@ const projects: Project[] = [
         stack: "HTML#CSS#JavaScript",
         view: "https://sergeymoryakov.github.io/seppo-digital/",
         code: "https://github.com/sergeymoryakov/seppo-digital/",
-        display: true,
+        display: false, // hidden while the site gets a new concept
         featured: true,
         id: 4,
     },
