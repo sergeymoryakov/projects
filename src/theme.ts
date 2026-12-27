@@ -1,12 +1,13 @@
 import { createTheme } from "@mui/material/styles";
 
-// Values from the UI kit v0.1 (navy, orange, light page)
+// Values from the UI kit v0.2 (navy, orange, light gray page)
 export const COLORS = {
     navy: "#0b1a2d",
-    cloud: "#f8f9fa",
+    cloud: "#f8f9fa", // text on navy
+    mist: "#e9eef4", // page background
     white: "#ffffff",
     orange: "#ff9f1c", // never as text on a light background
-    orangeDark: "#b45309", // links and focus outline on light backgrounds
+    orangeDark: "#b45309", // links on white cards, focus outline on light
     steel: "#4a5568", // secondary text on light
     softGray: "#cbd5e0", // secondary text on navy, card borders
 };
@@ -19,7 +20,7 @@ const theme = createTheme({
             dark: COLORS.orange,
             contrastText: COLORS.navy,
         },
-        background: { default: COLORS.cloud, paper: COLORS.white },
+        background: { default: COLORS.mist, paper: COLORS.white },
         text: { primary: COLORS.navy, secondary: COLORS.steel },
         divider: COLORS.softGray,
     },

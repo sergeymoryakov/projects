@@ -14,7 +14,7 @@
 
 ## Structure
 - `src/data/data.ts`: the project list (`display`, `featured`)
-- `src/theme.ts`: UI kit v0.1 colors, fonts and focus outline
+- `src/theme.ts`: UI kit v0.2 colors, fonts and focus outline
 - `src/Components/`: header, logo, card, footer
 - `src/assets/fonts/`: Inter (Latin characters only) and its licence
 - `public/images/`: card screenshots, 640 × 401 px JPEG
