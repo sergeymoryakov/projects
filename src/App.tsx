@@ -3,7 +3,6 @@ import { Box, CssBaseline, Container, Grid, Typography } from "@mui/material";
 import Header from "./Components/Header";
 import MediaCard from "./Components/MediaCard";
 import StickyFooter from "./Components/StickyFooter";
-import { COLOR_BODY, SHADOW_LIGHT_BG } from "./data/variables";
 
 import projects from "./data/data";
 
@@ -16,7 +15,6 @@ function App() {
                 display: "flex",
                 flexDirection: "column",
                 justifyContent: "start",
-                background: COLOR_BODY,
             }}
         >
             <CssBaseline />
@@ -30,13 +28,10 @@ function App() {
                         maxWidth={false}
                     >
                         <Typography
-                            variant="h4"
+                            variant="h1"
                             align="center"
                             color="textPrimary"
-                            my={2}
-                            sx={{
-                                textShadow: SHADOW_LIGHT_BG,
-                            }}
+                            my={4}
                         >
                             Our Projects
                         </Typography>

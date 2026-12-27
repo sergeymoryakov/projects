@@ -8,7 +8,6 @@ import Stack from "@mui/material/Stack";
 import Button from "@mui/material/Button";
 import Typography from "@mui/material/Typography";
 import { Project } from "../data/data";
-// import { SHADOW_LIGHT_BG } from "../data/variables";
 
 export default function MediaCard({
     project,
@@ -21,14 +20,12 @@ export default function MediaCard({
                 display: "flex",
                 flexDirection: "column",
                 height: "100%",
-                // background: SHADOW_LIGHT_BG,
             }}
         >
             <CardMedia
                 sx={{
                     aspectRatio: "16/9",
                     objectPosition: "50% 0%",
-                    borderRadius: "0.5rem 0.5rem 0 0",
                 }}
                 image={`images/${project.image}`}
                 title="website image"
@@ -38,7 +35,7 @@ export default function MediaCard({
                     flexGrow: 1,
                 }}
             >
-                <Typography gutterBottom variant="h5" component="div">
+                <Typography gutterBottom variant="h2" component="div">
                     {project.title}
                 </Typography>
                 <Typography

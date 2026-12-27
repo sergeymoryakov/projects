@@ -2,7 +2,7 @@ import { ReactElement } from "react";
 import Box from "@mui/material/Box";
 import Container from "@mui/material/Container";
 import Typography from "@mui/material/Typography";
-import { COLOR_BACKGROUND, COLOR_FONT } from "../data/variables";
+import { COLORS } from "../theme";
 
 export default function StickyFooter(): ReactElement {
     return (
@@ -11,13 +11,13 @@ export default function StickyFooter(): ReactElement {
             sx={{
                 py: 2,
                 mt: "auto",
-                background: COLOR_BACKGROUND,
-                color: COLOR_FONT,
+                backgroundColor: COLORS.navy,
+                color: COLORS.cloud,
             }}
         >
-            <Container maxWidth="sm">
+            <Container maxWidth={false}>
                 <Typography variant="body1">SEPPO.digital</Typography>
-                <Typography variant="body2">
+                <Typography variant="body2" sx={{ color: COLORS.softGray }}>
                     © {new Date().getFullYear()} Helsinki, Finland
                 </Typography>
             </Container>
