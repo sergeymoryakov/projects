@@ -1,45 +1,32 @@
-# Project Title: Web Portfolio Showcase
+# Projects: web portfolio
 
-## Description
+A one-page portfolio of my web projects. Each card shows a screenshot, a short description, the technologies used, and links to the live site and its code.
 
-This project is a web application designed to showcase my recent web projects. Each project is displayed on a card that includes the project's image, name, description, technology stack used, and a button to view the project. It's a great way to present my portfolio in a visually appealing and organized manner.
+**Live:** <https://sergeymoryakov.github.io/projects/>
 
-## Technologies Used
+## Built with
 
--   HTML
--   CSS
--   React.js
--   Material UI
--   Vite
+React, TypeScript, Material UI and Vite. The Inter font is stored in the project (SIL Open Font License).
 
-## Features
+## Run it locally
 
--   **Project Cards:** Each card displays key information about the projects including image, name, description, and tech stack.
--   **Responsive Design:** Ensures the web application is accessible and visually appealing across different devices and screen sizes.
--   **Material UI:** Utilizes Material UI components for a sleek, modern UI design.
--   **Vite for Fast Development:** Leverages Vite for an optimized and fast development experience.
+You need [Node.js](https://nodejs.org/).
 
-## Getting Started
+```
+npm install
+npm run dev
+```
 
-These instructions will get you a copy of the project up and running on your local machine for development and testing purposes.
+Then open the address shown in the Terminal.
 
-### Prerequisites
+## Add or change a project
 
--   Node.js installed on your local machine
--   Basic knowledge of HTML, CSS, and JavaScript
+1. Edit the list in `src/data/data.ts`.
+2. Put a screenshot (640 × 401 px, JPEG) in `public/images/`.
 
-### Installation
+- `display: false` hides a card.
+- `featured: true` puts it first, in the order of the list. The other cards are sorted by title.
 
-1. Clone the repository
-2. Navigate to the project directory
-3. Install dependencies (<code>npm install</code>)
-4. Run the project (<code>npm start</code>)
-5. Once the application is running, you can view your web project cards. Each card provides a snapshot of the project, and you can click the "View" button to explore each project in more detail.
-
-### Contributing
-
-Pull requests are welcome. For major changes, please open an issue first to discuss what you would like to change.
-
-### License
+## License
 
 MIT
