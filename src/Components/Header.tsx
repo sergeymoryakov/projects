@@ -26,8 +26,13 @@ function Header(): ReactElement {
                         LinkComponent="a"
                         href={URL_GITHUB_ACCOUNT}
                         target="_blank"
-                        aria-label="github url"
-                        sx={{ color: COLORS.cloud }}
+                        aria-label="GitHub profile (opens in a new tab)"
+                        sx={{
+                            color: COLORS.cloud,
+                            "&.Mui-focusVisible": {
+                                outlineColor: COLORS.orange,
+                            },
+                        }}
                     >
                         <GitHubIcon />
                     </IconButton>

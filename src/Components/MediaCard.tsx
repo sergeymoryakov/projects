@@ -23,19 +23,24 @@ export default function MediaCard({
             }}
         >
             <CardMedia
+                component="img"
+                loading="lazy"
+                alt={`Screenshot of ${project.title}`}
                 sx={{
                     aspectRatio: "16/9",
+                    objectFit: "cover",
                     objectPosition: "50% 0%",
+                    borderBottom: 1,
+                    borderColor: "divider",
                 }}
                 image={`images/${project.image}`}
-                title="website image"
             />
             <CardContent
                 sx={{
                     flexGrow: 1,
                 }}
             >
-                <Typography gutterBottom variant="h2" component="div">
+                <Typography gutterBottom variant="h2">
                     {project.title}
                 </Typography>
                 <Typography
@@ -73,7 +78,7 @@ export default function MediaCard({
                     LinkComponent="a"
                     href={project.view}
                     target="_blank"
-                    aria-label="view url"
+                    aria-label={`View ${project.title} (opens in a new tab)`}
                 >
                     View
                 </Button>

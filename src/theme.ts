@@ -35,6 +35,17 @@ const theme = createTheme({
         button: { fontWeight: 600, textTransform: "none" },
     },
     components: {
+        // Always-visible outline for keyboard users
+        MuiButtonBase: {
+            styleOverrides: {
+                root: {
+                    "&.Mui-focusVisible": {
+                        outline: `3px solid ${COLORS.orangeDark}`,
+                        outlineOffset: 2,
+                    },
+                },
+            },
+        },
         MuiCard: {
             defaultProps: { variant: "outlined" },
             styleOverrides: { root: { borderRadius: 12 } },
