@@ -61,7 +61,7 @@ const projects: Project[] = [
         stack: "HTML#CSS",
         view: "https://sergeymoryakov.github.io/cv/",
         code: "https://github.com/sergeymoryakov/cv/",
-        display: true,
+        display: false, // hidden until the CV content is updated
         id: 5,
     },
     {
