@@ -16,7 +16,7 @@ const projects: Project[] = [
         description: "Website for Karagoz Aviation agency",
         image: "kza-website.jpeg",
         stack: "HTML#CSS#JavaScript#Web Components#Vite",
-        view: "https://sergeymoryakov.github.io/kza-website/",
+        view: "https://karagozaviation.com/",
         code: "https://github.com/sergeymoryakov/kza-website/",
         display: true,
         featured: true,
